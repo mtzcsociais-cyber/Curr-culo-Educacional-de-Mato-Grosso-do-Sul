@@ -1,0 +1,28 @@
+{
+ "formato": 1,
+ "curriculos": [
+  {
+   "id": "ms-em-fgb",
+   "nome": "Mato Grosso do Sul: Ensino Médio, Formação Geral Básica",
+   "uf": "MS",
+   "etapa": "EM",
+   "versao": "2026.1",
+   "anoLetivo": 2026,
+   "situacao": "conferido automaticamente",
+   "atualizadoEm": "2026-12-29",
+   "arquivo": "MS-ensino-medio-curriculo-2026.json",
+   "tipo": "curriculo"
+  },
+  {
+   "id": "ms-em-essenciais",
+   "tipo": "recuperacao",
+   "nome": "Mato Grosso do Sul: Ensino Médio, Matriz de Habilidades Essenciais",
+   "uf": "MS",
+   "etapa": "EM",
+   "versao": "2022.1",
+   "situacao": "conferido automaticamente",
+   "atualizadoEm": "2026-12-29",
+   "arquivo": "MS-ensino-medio-habilidades-essenciais.json"
+  }
+ ]
+}
